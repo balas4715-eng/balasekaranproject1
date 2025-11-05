@@ -1,0 +1,25 @@
+ if(iscart){
+    return(
+      <main>
+      <div>
+        <h1>hello cart</h1>
+        <Button variant='secondary' onClick={handlemeh}>close</Button>
+      </div>
+      <div>
+        {cartdata&&cartdata.map((users,index)=>{
+          return(
+            <center key={index+1}>
+          <Card style={{ width: '18rem' }}  className='nnn'>
+            <center>
+              <Card.Img variant="top"  src={users.image} style={{ width: '9rem',height:'12rem'}}/>
+            </center>
+            <Card.Body>
+              <Card.Title>{users.category}</Card.Title>
+              <Card.Text style={{overflow:'scroll',height:"100px"}}>{users.description}
+              </Card.Text>
+              <Card.Text>${users.price}</Card.Text>
+              <Button variant="primary" onClick={()=>handlecart(users.id)}>BUY</Button>
+            </Card.Body>
+          </Card>)})}
+       </div>
+      </main>

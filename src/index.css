@@ -1,0 +1,46 @@
+.into{
+    background-color:ivory;
+    padding: 5px;
+    margin-top: 10px;
+    padding-left: 10px;
+}
+.his{
+   background-color: antiquewhite;
+   padding-left: 10px;
+   
+}
+.subhis{
+    background-color: thistle;
+    padding-left: 10px;
+    text-align: center;
+}
+.ps{
+    justify-content:space-evenly;
+    margin-top: 30px;
+}
+.cc{
+    color:silver;
+    background-color: black;
+    margin-top: 60px;
+    padding: 30px;
+    text-align: center;
+}
+.subhiss{
+    background-color: aqua;
+    padding-left: 10px;
+    text-align: center;
+}
+.pl{
+    display: inline;
+}
+.pb{
+    display: inline-block;
+    margin-left: 70%;
+}
+.cv{
+    display: inline;
+}
+.bv{
+    display: inline-block;
+    margin-left: 60%;
+}
